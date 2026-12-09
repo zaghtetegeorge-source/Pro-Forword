@@ -13,7 +13,7 @@
   links.addEventListener('click', e => { if (e.target.tagName === 'A') { links.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
 
   // WhatsApp links
-  if (WHATSAPP) for (const a of $$('[data-wa]')) { a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hello Pro-Forward, I would like to discuss an installation project.')}`; a.target = '_blank'; a.rel = 'noopener'; }
+  if (WHATSAPP) for (const a of $$('[data-wa]')) { a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hello ProForward, I would like to discuss an installation project.')}`; a.target = '_blank'; a.rel = 'noopener'; }
 
   // marquee
   const mt = $('#mtrack');
@@ -33,7 +33,7 @@
         el.classList.toggle('err', bad); el.setAttribute('aria-invalid', bad); if (bad) ok = false;
       }
       msg.classList.remove('on'); void msg.offsetWidth; msg.classList.add('on');
-      msg.textContent = ok ? 'Thank you. This form is not yet connected to an inbox. Once it is, your enquiry will go straight to the Pro-Forward team.' : 'Please complete the highlighted fields.';
+      msg.textContent = ok ? 'Thank you. This form is not yet connected to an inbox. Once it is, your enquiry will go straight to the ProForward team.' : 'Please complete the highlighted fields.';
     });
     form.addEventListener('input', e => { if (e.target.classList.contains('err') && e.target.value.trim()) e.target.classList.remove('err'); });
   }
